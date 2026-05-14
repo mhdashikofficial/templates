@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Premium Multipurpose Showcase</title>
+    <meta name="description" content="Award-winning premium multi-template showcase featuring stunning UI/UX, animations, and responsive design.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-cyberpunk" data-theme="cyberpunk">
+    
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <div class="logo-text glitch" data-text="AURA">AURA</div>
+            <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">AURA<span class="dot">.</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <div class="theme-switcher">
+                    <button class="theme-btn active" data-set-theme="cyberpunk" title="Dark Cyberpunk"></button>
+                    <button class="theme-btn" data-set-theme="corporate" title="Clean Corporate"></button>
+                    <button class="theme-btn" data-set-theme="neon" title="Agency Neon"></button>
+                    <button class="theme-btn" data-set-theme="bw" title="Elegant B&W"></button>
+                </div>
+                <button class="menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="gradient-sphere s1"></div>
+                <div class="gradient-sphere s2"></div>
+                <div class="noise-overlay"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-up">Award Winning Digital Agency</div>
+                    <h1 class="hero-title reveal-text">
+                        <span>Crafting Digital</span><br>
+                        <span class="gradient-text">Masterpieces</span>
+                    </h1>
+                    <p class="hero-desc fade-up delay-1">Elevate your brand with premium, future-ready digital experiences. We blend aesthetics with cutting-edge technology.</p>
+                    <div class="hero-btns fade-up delay-2">
+                        <a href="#portfolio" class="btn btn-primary magnetic">Explore Work <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline magnetic">Start Project</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in delay-3">
+                    <div class="glass-card main-card parallax" data-speed="0.05">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop" alt="Abstract 3D Art" class="hero-img">
+                        <div class="floating-badge fb-1 parallax" data-speed="-0.1">
+                            <i class="fas fa-star"></i>
+                            <span>4.9/5 Rating</span>
+                        </div>
+                        <div class="floating-badge fb-2 parallax" data-speed="0.15">
+                            <i class="fas fa-award"></i>
+                            <span>Awwwards SOTD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span class="mouse"><span class="wheel"></span></span>
+                <span class="text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Our <span class="gradient-text">Expertise</span></h2>
+                    <p class="section-subtitle">Premium lifestyle and business services tailored for excellence.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card glass-panel fade-up stagger">
+                        <div class="card-icon"><i class="fas fa-camera"></i></div>
+                        <h3>Premium Photography</h3>
+                        <p>Cinematic capturing of life's most precious moments with state-of-the-art equipment.</p>
+                        <a href="#" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="service-card glass-panel fade-up stagger">
+                        <div class="card-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Luxury Event Planning</h3>
+                        <p>Bespoke event orchestration from concept to flawless execution for elite clientele.</p>
+                        <a href="#" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="service-card glass-panel fade-up stagger">
+                        <div class="card-icon"><i class="fas fa-couch"></i></div>
+                        <h3>Interior Design</h3>
+                        <p>Transforming spaces into breathtaking environments that reflect your unique aesthetic.</p>
+                        <a href="#" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="service-card glass-panel fade-up stagger">
+                        <div class="card-icon"><i class="fas fa-building"></i></div>
+                        <h3>Real Estate Showcase</h3>
+                        <p>Immersive property presentations that highlight architectural brilliance.</p>
+                        <a href="#" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section-padding">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="portfolio-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="architecture">Architecture</button>
+                        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                        <button class="filter-btn" data-filter="branding">Branding</button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item glass-panel fade-up" data-category="architecture">
+                        <div class="item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" alt="Modern Villa" class="item-img">
+                            <div class="item-overlay">
+                                <a href="#" class="view-btn magnetic"><i class="fas fa-eye"></i></a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Architecture</span>
+                            <h3 class="item-title">The Obsidian Villa</h3>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="portfolio-item glass-panel fade-up" data-category="lifestyle">
+                        <div class="item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2070&auto=format&fit=crop" alt="Spa Resort" class="item-img">
+                            <div class="item-overlay">
+                                <a href="#" class="view-btn magnetic"><i class="fas fa-eye"></i></a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Lifestyle</span>
+                            <h3 class="item-title">Aether Wellness Retreat</h3>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="portfolio-item glass-panel fade-up" data-category="branding">
+                        <div class="item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070&auto=format&fit=crop" alt="Photography" class="item-img">
+                            <div class="item-overlay">
+                                <a href="#" class="view-btn magnetic"><i class="fas fa-eye"></i></a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Branding</span>
+                            <h3 class="item-title">Neon Nights Campaign</h3>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="portfolio-item glass-panel fade-up" data-category="lifestyle">
+                        <div class="item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop" alt="Restaurant" class="item-img">
+                            <div class="item-overlay">
+                                <a href="#" class="view-btn magnetic"><i class="fas fa-eye"></i></a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Lifestyle</span>
+                            <h3 class="item-title">Lumina Gastronomy</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Stats Section -->
+        <section id="about" class="about section-padding">
+            <div class="container about-container">
+                <div class="about-content fade-right">
+                    <h2 class="section-title">Driven by <span class="gradient-text">Innovation</span></h2>
+                    <p class="about-text">We are a collective of visionaries, designers, and strategists dedicated to pushing the boundaries of what's possible. Our approach merges art with logic.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h4 class="stat-number"><span class="counter" data-target="150">0</span>+</h4>
+                            <p class="stat-label">Projects Delivered</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-number"><span class="counter" data-target="45">0</span></h4>
+                            <p class="stat-label">Industry Awards</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-number"><span class="counter" data-target="99">0</span>%</h4>
+                            <p class="stat-label">Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual fade-left">
+                    <div class="image-stack">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop" alt="Team Collaboration" class="img-back parallax" data-speed="-0.05">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop" alt="Office Space" class="img-front parallax" data-speed="0.1">
+                        <div class="experience-badge magnetic">
+                            <span class="years">10+</span>
+                            <span class="text">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-up">Client <span class="gradient-text">Stories</span></h2>
+                
+                <div class="testimonial-slider fade-up delay-1">
+                    <div class="testimonial-track">
+                        <div class="testimonial-card glass-panel">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p class="quote-text">"Absolutely phenomenonal work. The attention to detail and premium feel transformed our brand identity completely."</p>
+                            <div class="client-info">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop" alt="Sarah J." class="client-img">
+                                <div>
+                                    <h5 class="client-name">Sarah Jenkins</h5>
+                                    <span class="client-role">CEO, Aether Resorts</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card glass-panel">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p class="quote-text">"The level of creativity and technical execution is unmatched. They didn't just build a website, they crafted an experience."</p>
+                            <div class="client-info">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1887&auto=format&fit=crop" alt="Michael T." class="client-img">
+                                <div>
+                                    <h5 class="client-name">Michael Thorne</h5>
+                                    <span class="client-role">Founder, Obsidian Arch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="pricing section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Premium <span class="gradient-text">Packages</span></h2>
+                    <p class="section-subtitle">Transparent investments for transformative results.</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card glass-panel fade-up">
+                        <div class="card-header">
+                            <h3>Essential</h3>
+                            <div class="price"><span>$</span>4,999</div>
+                            <p>Perfect for emerging luxury brands.</p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Custom Brand Identity</li>
+                            <li><i class="fas fa-check"></i> 5-Page Premium Website</li>
+                            <li><i class="fas fa-check"></i> Essential SEO Setup</li>
+                            <li><i class="fas fa-check"></i> 1 Month Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline full-width">Select Plan</a>
+                    </div>
+                    
+                    <div class="pricing-card glass-panel popular fade-up delay-1">
+                        <div class="popular-badge">Most Chosen</div>
+                        <div class="card-header">
+                            <h3>Elevated</h3>
+                            <div class="price"><span>$</span>9,999</div>
+                            <p>For established businesses seeking impact.</p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Complete Rebranding</li>
+                            <li><i class="fas fa-check"></i> Interactive 3D Web Experience</li>
+                            <li><i class="fas fa-check"></i> Advanced Animations & GSAP</li>
+                            <li><i class="fas fa-check"></i> High-End Photography</li>
+                            <li><i class="fas fa-check"></i> 3 Months Priority Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary full-width">Select Plan</a>
+                    </div>
+                    
+                    <div class="pricing-card glass-panel fade-up delay-2">
+                        <div class="card-header">
+                            <h3>Enterprise</h3>
+                            <div class="price">Custom</div>
+                            <p>Tailored solutions for industry leaders.</p>
+                        </div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Omnichannel Experience Design</li>
+                            <li><i class="fas fa-check"></i> Custom Web App Development</li>
+                            <li><i class="fas fa-check"></i> Dedicated Art Director</li>
+                            <li><i class="fas fa-check"></i> Video Production</li>
+                            <li><i class="fas fa-check"></i> 24/7 Concierge Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline full-width">Let's Talk</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-up">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                
+                <div class="faq-container fade-up delay-1">
+                    <div class="faq-item glass-panel">
+                        <div class="faq-question">
+                            <h4>What is the typical timeline for a premium project?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>A standard premium website project typically takes 6-8 weeks from initial concept to launch. Complex interactive experiences may take 10-14 weeks to ensure flawless execution and performance optimization.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel">
+                        <div class="faq-question">
+                            <h4>Do you provide ongoing maintenance?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer bespoke retainer packages to ensure your digital presence remains cutting-edge, secure, and fully optimized long after the initial launch.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel">
+                        <div class="faq-question">
+                            <h4>Can we integrate e-commerce into the design?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. We specialize in headless commerce solutions using Shopify or custom backends, wrapping them in highly engaging, frictionless frontend experiences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="contact-wrapper glass-panel fade-up">
+                    <div class="contact-info">
+                        <h2>Let's build the <span class="gradient-text">Future</span></h2>
+                        <p>Ready to elevate your digital presence? Reach out to schedule an exclusive consultation.</p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h5>Email Us</h5>
+                                    <p>hello@aurastudio.com</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h5>Call Us</h5>
+                                    <p>+1 (800) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h5>Visit Us</h5>
+                                    <p>100 Innovation Drive, Tech District<br>New York, NY 10001</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="web">Digital Experience</option>
+                                <option value="brand">Brand Identity</option>
+                                <option value="photo">Photography/Video</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Project Details</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">AURA<span class="dot">.</span></a>
+                    <p>Crafting digital excellence since 2020. Award-winning experiences for premium brands.</p>
+                    <div class="social-links">
+                        <a href="#" class="magnetic"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="magnetic"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="magnetic"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="magnetic"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-group">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Work</a></li>
+                            <li><a href="#about">Studio</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Studio. All rights reserved.</p>
+                <button id="scrollToTop" class="scroll-top magnetic">
+                    <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

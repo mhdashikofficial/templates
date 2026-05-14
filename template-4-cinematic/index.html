@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematica | Immersive Experience</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Overlay Menu -->
+    <div class="overlay-menu">
+        <div class="menu-bg"></div>
+        <div class="menu-content">
+            <ul class="menu-links">
+                <li><a href="#" class="menu-item"><span class="num">01</span> Home</a></li>
+                <li><a href="#" class="menu-item"><span class="num">02</span> The Vision</a></li>
+                <li><a href="#" class="menu-item"><span class="num">03</span> Portfolio</a></li>
+                <li><a href="#" class="menu-item"><span class="num">04</span> Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">Cinematica.</a>
+        <button class="menu-toggle">
+            <span class="line line-1"></span>
+            <span class="line line-2"></span>
+        </button>
+    </nav>
+
+    <!-- Fixed Frame -->
+    <div class="frame">
+        <div class="frame-text top-left">Est. 2026</div>
+        <div class="frame-text bottom-right">Scroll to explore</div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero panel">
+            <div class="bg-image parallax" data-speed="0.3">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop" alt="Cinematic View">
+            </div>
+            <div class="overlay"></div>
+            
+            <div class="hero-content">
+                <h1 class="split-text">A Symphony of<br><i>Light & Shadow</i></h1>
+                <p class="fade-up">An immersive visual journey through architecture, space, and time.</p>
+            </div>
+        </section>
+
+        <!-- Chapter 1 -->
+        <section class="chapter panel dark">
+            <div class="container chapter-container">
+                <div class="chapter-text fade-up">
+                    <span class="chapter-num">Chapter I</span>
+                    <h2>The Art of<br>Restraint</h2>
+                    <p>We believe in the power of negative space. In a world of constant noise, we craft environments that breathe, allowing the true essence of the subject to emerge naturally.</p>
+                    <a href="#" class="link-btn">Discover the philosophy</a>
+                </div>
+                <div class="chapter-image parallax-img">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Architecture">
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Horizontal -->
+        <section class="gallery-scroll">
+            <div class="gallery-track">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop" alt="Interior">
+                    <div class="item-caption">The Obsidian Room</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Interior">
+                    <div class="item-caption">Minimalist Haven</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop" alt="Interior">
+                    <div class="item-caption">Aether Lounge</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 2 -->
+        <section class="chapter panel full-img">
+            <div class="bg-image parallax" data-speed="0.2">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop" alt="Restaurant Experience">
+            </div>
+            <div class="overlay heavy"></div>
+            
+            <div class="center-content text-center fade-up">
+                <span class="chapter-num">Chapter II</span>
+                <h2>Sensory<br><i>Experiences</i></h2>
+                <a href="#" class="circle-btn">View Menu</a>
+            </div>
+        </section>
+
+        <!-- Footer / Contact -->
+        <footer class="footer panel dark">
+            <div class="container footer-content text-center fade-up">
+                <h2>Let's create something<br><i>extraordinary.</i></h2>
+                <a href="mailto:hello@cinematica.com" class="big-link">hello@cinematica.com</a>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Cinematica.</p>
+                    <div class="socials">
+                        <a href="#">Instagram</a>
+                        <a href="#">Vimeo</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

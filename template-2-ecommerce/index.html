@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe | High-End E-Commerce</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP & Lenis for Smooth Scrolling -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <span>Complimentary global shipping on all orders over $500</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <button class="menu-btn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Editorial</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-center">
+            <a href="#" class="logo">LUXE</a>
+        </div>
+        
+        <div class="nav-right">
+            <button class="icon-btn search-btn"><i class="fas fa-search"></i></button>
+            <button class="icon-btn account-btn"><i class="far fa-user"></i></button>
+            <button class="icon-btn cart-btn">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">2</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=1887&auto=format&fit=crop" alt="Bag">
+                <div class="item-details">
+                    <h4>The Obsidian Tote</h4>
+                    <span class="price">$1,250</span>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span>$1,250</span>
+            </div>
+            <button class="btn btn-primary full-width">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-image-wrap parallax" data-speed="0.2">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" alt="Fashion Editorial">
+            </div>
+            <div class="hero-content">
+                <h1 class="fade-up">The Fall <br><i>Collection</i></h1>
+                <a href="#shop" class="btn btn-outline fade-up delay-1">Discover Now</a>
+            </div>
+        </section>
+
+        <!-- New Arrivals (Horizontal Scroll via CSS) -->
+        <section id="shop" class="new-arrivals section-padding">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2>New Arrivals</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                
+                <div class="product-carousel">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=1887&auto=format&fit=crop" alt="Tote Bag" class="img-front">
+                            <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=1915&auto=format&fit=crop" alt="Tote Bag Detail" class="img-back">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <h3>The Obsidian Tote</h3>
+                            <span class="price">$1,250</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596803244618-8dbee441d70b?q=80&w=2071&auto=format&fit=crop" alt="Watch" class="img-front">
+                            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=1888&auto=format&fit=crop" alt="Watch Detail" class="img-back">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Chronograph Silver</h3>
+                            <span class="price">$3,400</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?q=80&w=1887&auto=format&fit=crop" alt="Perfume" class="img-front">
+                            <img src="https://images.unsplash.com/photo-1595425970377-c9703bc48b3b?q=80&w=1887&auto=format&fit=crop" alt="Perfume Detail" class="img-back">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Aether Eau de Parfum</h3>
+                            <span class="price">$280</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509319117193-57bab727e09d?q=80&w=1887&auto=format&fit=crop" alt="Sunglasses" class="img-front">
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=2080&auto=format&fit=crop" alt="Sunglasses Detail" class="img-back">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Acetate Aviators</h3>
+                            <span class="price">$450</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Editorial -->
+        <section class="editorial section-padding">
+            <div class="container editorial-container">
+                <div class="editorial-image parallax-img">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop" alt="Editorial Fashion">
+                </div>
+                <div class="editorial-content fade-up">
+                    <span class="subtitle">Editorial</span>
+                    <h2>The Art of <br><i>Minimalism</i></h2>
+                    <p>Discover our latest capsule collection focusing on architectural silhouettes, premium fabrics, and a muted, timeless color palette.</p>
+                    <a href="#" class="link-underline">Read the Journal</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter -->
+        <section class="newsletter section-padding text-center">
+            <div class="container">
+                <h2 class="fade-up">Join the <i>Atelier</i></h2>
+                <p class="fade-up delay-1">Subscribe to receive early access to new releases, exclusive editorials, and styling tips.</p>
+                <form class="newsletter-form fade-up delay-2">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">LUXE</a>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Ready to Wear</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Assistance</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

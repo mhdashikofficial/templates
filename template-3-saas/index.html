@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova | Modern SaaS Platform</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                NOVA
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#">Resources</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="#" class="login-link">Log in</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Background Glows -->
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge fade-up">v2.0 is now live <i class="fas fa-arrow-right"></i></div>
+                    <h1 class="fade-up delay-1">Build faster with <br><span class="gradient-text">intelligent workflows</span></h1>
+                    <p class="fade-up delay-2">Nova is the all-in-one workspace that helps modern engineering teams ship higher quality code, faster than ever before.</p>
+                    
+                    <div class="hero-cta fade-up delay-3">
+                        <a href="#" class="btn btn-primary btn-lg">Start for free</a>
+                        <a href="#" class="btn btn-outline btn-lg"><i class="fas fa-play-circle"></i> Watch Demo</a>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Mockup -->
+                <div class="dashboard-mockup fade-up delay-4">
+                    <div class="mockup-header">
+                        <div class="dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop" alt="Dashboard UI" class="mockup-img">
+                    
+                    <!-- Floating Elements -->
+                    <div class="float-card fc-1">
+                        <div class="fc-icon success"><i class="fas fa-check"></i></div>
+                        <div>
+                            <h4>Deploy Successful</h4>
+                            <span>Just now</span>
+                        </div>
+                    </div>
+                    
+                    <div class="float-card fc-2">
+                        <div class="fc-icon warning"><i class="fas fa-bolt"></i></div>
+                        <div>
+                            <h4>API Performance</h4>
+                            <span>+45% this week</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section id="features" class="features section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <span class="subheading">Features</span>
+                    <h2>Everything you need to scale</h2>
+                    <p>Powerful tools designed for teams who demand performance.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card glass fade-up">
+                        <div class="icon-wrap"><i class="fas fa-rocket"></i></div>
+                        <h3>Instant Deployment</h3>
+                        <p>Push your code and we handle the rest. Zero configuration required for global edge deployment.</p>
+                    </div>
+                    
+                    <div class="feature-card glass fade-up delay-1">
+                        <div class="icon-wrap"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Enterprise Security</h3>
+                        <p>Bank-grade encryption, SOC2 compliance, and automated vulnerability scanning built-in.</p>
+                    </div>
+                    
+                    <div class="feature-card glass fade-up delay-2">
+                        <div class="icon-wrap"><i class="fas fa-chart-network"></i></div>
+                        <h3>Real-time Analytics</h3>
+                        <p>Monitor performance, track user behavior, and debug issues with millisecond precision.</p>
+                    </div>
+                    
+                    <div class="feature-card glass fade-up">
+                        <div class="icon-wrap"><i class="fas fa-users"></i></div>
+                        <h3>Team Collaboration</h3>
+                        <p>Built-in code reviews, inline comments, and seamless integration with Slack and GitHub.</p>
+                    </div>
+                    
+                    <div class="feature-card glass fade-up delay-1">
+                        <div class="icon-wrap"><i class="fas fa-plug"></i></div>
+                        <h3>Extensive API</h3>
+                        <p>Connect Nova to your existing stack with our GraphQL and REST APIs.</p>
+                    </div>
+                    
+                    <div class="feature-card glass fade-up delay-2">
+                        <div class="icon-wrap"><i class="fas fa-robot"></i></div>
+                        <h3>AI Automation</h3>
+                        <p>Let our AI assist with code reviews, test generation, and performance optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="pricing section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <span class="subheading">Pricing</span>
+                    <h2>Simple, transparent pricing</h2>
+                    
+                    <div class="billing-toggle">
+                        <span class="active">Monthly</span>
+                        <div class="toggle-switch"></div>
+                        <span>Annually <span class="discount">Save 20%</span></span>
+                    </div>
+                </div>
+                
+                <div class="pricing-grid">
+                    <!-- Starter -->
+                    <div class="pricing-card glass fade-up">
+                        <div class="card-top">
+                            <h3>Starter</h3>
+                            <p>Perfect for side projects</p>
+                            <div class="price"><span>$</span>0<span>/mo</span></div>
+                            <button class="btn btn-outline full-width">Get Started</button>
+                        </div>
+                        <div class="card-bottom">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Up to 3 users</li>
+                                <li><i class="fas fa-check"></i> 10GB bandwidth</li>
+                                <li><i class="fas fa-check"></i> Community support</li>
+                                <li class="disabled"><i class="fas fa-times"></i> Advanced analytics</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Pro -->
+                    <div class="pricing-card glass popular fade-up delay-1">
+                        <div class="popular-tag">Most Popular</div>
+                        <div class="card-top">
+                            <h3>Pro</h3>
+                            <p>For growing teams</p>
+                            <div class="price"><span>$</span>49<span>/mo</span></div>
+                            <button class="btn btn-primary full-width">Start Free Trial</button>
+                        </div>
+                        <div class="card-bottom">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Up to 10 users</li>
+                                <li><i class="fas fa-check"></i> 500GB bandwidth</li>
+                                <li><i class="fas fa-check"></i> Priority support</li>
+                                <li><i class="fas fa-check"></i> Advanced analytics</li>
+                                <li><i class="fas fa-check"></i> Custom domains</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Enterprise -->
+                    <div class="pricing-card glass fade-up delay-2">
+                        <div class="card-top">
+                            <h3>Enterprise</h3>
+                            <p>For scale and security</p>
+                            <div class="price">Custom</div>
+                            <button class="btn btn-outline full-width">Contact Sales</button>
+                        </div>
+                        <div class="card-bottom">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Unlimited users</li>
+                                <li><i class="fas fa-check"></i> Unlimited bandwidth</li>
+                                <li><i class="fas fa-check"></i> 24/7 phone support</li>
+                                <li><i class="fas fa-check"></i> SOC2 & SSO</li>
+                                <li><i class="fas fa-check"></i> Dedicated account manager</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section-padding">
+            <div class="container">
+                <div class="cta-box glass fade-up">
+                    <div class="glow glow-3"></div>
+                    <h2>Ready to supercharge your workflow?</h2>
+                    <p>Join over 10,000 teams building the future with Nova.</p>
+                    <div class="cta-btns">
+                        <button class="btn btn-primary btn-lg">Start your free trial</button>
+                        <button class="btn btn-outline btn-lg">Talk to sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon"></div>
+                        NOVA
+                    </a>
+                    <p>The modern workspace for engineering teams.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Nova Technologies Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
